@@ -1,1 +1,1 @@
-Документация на русском
+Welcome to our wiki!
